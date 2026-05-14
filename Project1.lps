@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="Project1.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos X="19" Y="16"/>
+        <UsageCount Value="53"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="Unit1.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="104"/>
+        <CursorPos X="41" Y="113"/>
+        <UsageCount Value="53"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="utils.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="15"/>
+        <TopLine Value="13"/>
+        <CursorPos X="25" Y="30"/>
+        <UsageCount Value="50"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\graphics.pp"/>
+        <UnitName Value="Graphics"/>
+        <EditorIndex Value="16"/>
+        <TopLine Value="838"/>
+        <CursorPos X="15" Y="847"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\components\lazutils\graphtype.pp"/>
+        <UnitName Value="GraphType"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="31"/>
+        <CursorPos X="3" Y="42"/>
+        <UsageCount Value="6"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\fpimagebitmap.inc"/>
+        <EditorIndex Value="20"/>
+        <TopLine Value="131"/>
+        <CursorPos Y="141"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\graphic.inc"/>
+        <EditorIndex Value="17"/>
+        <TopLine Value="235"/>
+        <CursorPos Y="242"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\rasterimage.inc"/>
+        <EditorIndex Value="18"/>
+        <TopLine Value="426"/>
+        <CursorPos Y="441"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\bitmap.inc"/>
+        <EditorIndex Value="19"/>
+        <TopLine Value="143"/>
+        <CursorPos Y="156"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\control.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="3998"/>
+        <CursorPos Y="4010"/>
+        <UsageCount Value="8"/>
+      </Unit>
+      <Unit>
+        <Filename Value="Unit1.lfm"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="40"/>
+        <CursorPos X="28" Y="43"/>
+        <UsageCount Value="6"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\lresources.pp"/>
+        <UnitName Value="LResources"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="793"/>
+        <CursorPos X="20" Y="802"/>
+        <UsageCount Value="6"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgradefaultbitmap.pas"/>
+        <UnitName Value="BGRADefaultBitmap"/>
+        <EditorIndex Value="13"/>
+        <TopLine Value="580"/>
+        <CursorPos X="15" Y="591"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgrabitmap.pas"/>
+        <UnitName Value="BGRABitmap"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="336"/>
+        <CursorPos X="24" Y="339"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgraunits.pas"/>
+        <UnitName Value="BGRAUnits"/>
+        <EditorIndex Value="11"/>
+        <CursorPos X="3" Y="17"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgrabitmaptypes.pas"/>
+        <UnitName Value="BGRABitmapTypes"/>
+        <EditorIndex Value="12"/>
+        <TopLine Value="132"/>
+        <CursorPos X="3" Y="144"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgrapixel.inc"/>
+        <EditorIndex Value="14"/>
+        <TopLine Value="110"/>
+        <CursorPos X="3" Y="213"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\intfgraphics.pas"/>
+        <UnitName Value="IntfGraphics"/>
+        <EditorIndex Value="9"/>
+        <TopLine Value="3624"/>
+        <CursorPos X="51" Y="3646"/>
+        <UsageCount Value="19"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="737"/>
+        <CursorPos X="23" Y="748"/>
+        <UsageCount Value="19"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\classes\classesh.inc"/>
+        <EditorIndex Value="7"/>
+        <TopLine Value="106"/>
+        <CursorPos X="3" Y="118"/>
+        <UsageCount Value="17"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\trackbar.inc"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="348"/>
+        <CursorPos Y="360"/>
+        <UsageCount Value="12"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgracustombitmap.inc"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="788"/>
+        <CursorPos X="15" Y="799"/>
+        <UsageCount Value="12"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\geometrytypes.inc"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="96"/>
+        <CursorPos X="3" Y="107"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgraclasses.pas"/>
+        <UnitName Value="BGRAClasses"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="73"/>
+        <CursorPos X="3" Y="85"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\types.pp"/>
+        <UnitName Value="Types"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="99"/>
+        <CursorPos X="3" Y="107"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="505" Column="20" TopLine="489"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <Caret Line="748" Column="23" TopLine="737"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <Caret Line="1798" Column="42" TopLine="1778"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <Caret Line="2536" Column="13" TopLine="2516"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <Caret Line="748" Column="23" TopLine="737"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <Caret Line="1798" Column="42" TopLine="1778"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\unibitmap.inc"/>
+        <Caret Line="2536" Column="13" TopLine="2516"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="503" Column="25" TopLine="489"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgracustombitmap.inc"/>
+        <Caret Line="783" Column="56" TopLine="772"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\geometrytypes.inc"/>
+        <Caret Line="23" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgraclasses.pas"/>
+        <Caret Line="85" Column="3" TopLine="73"/>
+      </Position>
+      <Position>
+        <Filename Value="..\bgrabitmap-11.6.6\bgrabitmap\bgracustombitmap.inc"/>
+        <Caret Line="783" Column="30" TopLine="780"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="503" Column="38" TopLine="489"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="446" Column="35" TopLine="440"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="79" Column="32" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="117" Column="45" TopLine="110"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="118" Column="46" TopLine="110"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="274" Column="20" TopLine="262"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="446" Column="35" TopLine="426"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="79" Column="32" TopLine="63"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="117" Column="35" TopLine="101"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="118" Column="46" TopLine="101"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="271" Column="34" TopLine="258"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="64" TopLine="53"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="266" Column="20" TopLine="257"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="77" Column="32" TopLine="65"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="115" Column="45" TopLine="95"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="116" Column="46" TopLine="96"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="266" Column="20" TopLine="246"/>
+      </Position>
+      <Position>
+        <Filename Value="Unit1.pas"/>
+        <Caret Line="438" Column="35" TopLine="418"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+  <Debugging>
+    <Watches>
+      <Item ClassAutoCast="True">
+        <Expression Value="ResultBitmap.Height"/>
+      </Item>
+    </Watches>
+  </Debugging>
+</CONFIG>

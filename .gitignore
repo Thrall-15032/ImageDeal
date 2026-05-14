@@ -1,0 +1,5 @@
+.svn
+*.exe
+backup
+lib
+/__history
